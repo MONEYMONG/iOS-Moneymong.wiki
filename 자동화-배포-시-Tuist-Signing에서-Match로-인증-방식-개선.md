@@ -30,11 +30,11 @@ Tuist와 Fastlane을 함께 사용할 때 Signing을 처리할 수 있는 방법
 
 match 도입을 위한 단계는 다음과 같다.
 
-1. 인증서를 관리할 비공개 저장소 생성
-2. 비공개 저장소에 인증서 등록
-3. 수동으로 인증서 적용
-4. Fastlane에 match 적용
-5. SSH Key 생성
+1. [인증서를 관리할 비공개 저장소 생성](#비공개-저장소-생성)
+2. [비공개 저장소에 인증서 등록](#인증서-등록)
+3. [수동으로 인증서 적용](#Tuist에서-수동으로-인증서-등록)
+4. [Fastlane에 match 적용](#fastlane-match-적용)
+5. [SSH Key 생성](#SSH-Key-생성)
 
 ### 비공개 저장소 생성
 
@@ -253,3 +253,13 @@ jobs:
 여기까지 완료했다면, 배포 자동화 세팅 완료이다.
 
 <img src="https://github.com/user-attachments/assets/a2f03114-3386-4c45-b51c-0591cb5a3f4a" width=800>
+
+## 관련 PR
+
+- [Tuist Signing -> Match 인증 방식 변경(527)](https://github.com/MONEYMONG/iOS-Moneymong/pull/79)
+
+## 참고
+
+- [match 공식문서](https://docs.fastlane.tools/actions/match/)
+- [fastlane match를 통해 팀원들과 인증서 공유하기](https://green1229.tistory.com/478)
+- [[CI/CD] fastlane + Github Actions을 이용한 iOS 배포 자동화 구축](https://medium.com/@kyuchul2/ci-cd-fastlane-github-actions%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-ios-%EB%B0%B0%ED%8F%AC-%EC%9E%90%EB%8F%99%ED%99%94-%EA%B5%AC%EC%B6%95-6c777a63aa13)
