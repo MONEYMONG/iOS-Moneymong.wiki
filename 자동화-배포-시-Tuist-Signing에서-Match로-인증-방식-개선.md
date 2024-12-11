@@ -19,3 +19,12 @@ Tuist와 Fastlane을 함께 사용할 때 Signing을 처리할 수 있는 방법
 
 ### Match 도입
 
+> match 란,
+
+match 도입을 위한 단계는 다음과 같다.
+
+1. 인증서를 관리할 비공개 저장소 생성
+2. 비공개 저장소에 인증서 등록
+3. 수동으로 인증서 적용
+4. Fastlane에 match 적용
+5. SSH Key 생성
