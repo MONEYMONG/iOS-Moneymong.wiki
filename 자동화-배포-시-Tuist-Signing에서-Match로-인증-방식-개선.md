@@ -19,7 +19,8 @@ Tuist와 Fastlane을 함께 사용할 때 Signing을 처리할 수 있는 방법
 
 ### Match 도입
 
-> match 란,
+> [!NOTE]
+> match란,
 
 match 도입을 위한 단계는 다음과 같다.
 
