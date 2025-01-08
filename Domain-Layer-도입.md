@@ -19,7 +19,7 @@
 
 # Domain Layer 도입
 
-머니몽은 모듈화를 통해 역할에 따라 모듈이 분리되어 있지만, 설계 단계에서 **클린 아키텍처**를 참고하였다. 
+머니몽은 모듈화를 통해 역할에 따라 모듈이 분리되어 있지만, 설계 단계에서 [**클린 아키텍처**](https://siwon-code.tistory.com/39)를 참고하였다. 
 
 <img src="https://github.com/user-attachments/assets/5c5e7522-dc28-42d6-b375-8f0092fcfeec" width=100%>
 
