@@ -25,7 +25,7 @@
 
 > 출처: https://tech.olx.com/clean-architecture-and-mvvm-on-ios-c9d167d9f5b3
 
-개발 초기엔 `UseCase`의 필요성을 느끼지 못했다. 왜냐하면 `Repository`만으로도 모든 동작을 수행할 수 있었으며, 그만큼 개발 시간이 늘어나기 때문이다. 즉, 머니몽의 `Repository`는 `Repository + UseCase`의 역할을 수행했다.
+개발 초기엔 `UseCase`의 필요성을 느끼지 못했다. 왜냐하면 `Repository`만으로도 모든 동작을 수행할 수 있었으며, UseCase를 추가로 구현해야하는 만큼 개발 시간이 늘어나기 때문이다. 즉, 머니몽의 `Repository`는 `Repository + UseCase`의 역할을 수행했다.
 
 하지만, API와 기능들이 확장되면서 `Repository`의 사이즈가 커지고, 그 결과 클라이언트에게 필요하지 않은 인터페이스까지 노출되는 문제가 발생했다. 이는 객체지향 설계 관점에서 SOLID 원칙 중 **ISP(Interface Segregation Principle, 인터페이스 분리 원칙)를 위반하는 행위**이며, 불필요한 인터페이스가 제공될 경우 객체의 역할을 벗어나는 동작을 수행할 가능성이 있다.
 
