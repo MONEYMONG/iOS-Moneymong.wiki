@@ -56,6 +56,8 @@ Domain Layer를 도입함으로써 다음과 같은 문제를 해결하려고 �
 
 Presentation Layer(머니몽에선 Feature)에 해당하는 `MyPage`는 Data Layer(머니몽에선 Core)에 해당하는 `Repository`에 접근하기 위해 Core를 `import` 해야했다. Core에는 `Repository` 외에도 `Network`, `LocalStorage` 등 클라이언트 뒤에서 동작하는 객체들이 포함되어 있다. 
 
+![image](https://github.com/user-attachments/assets/ad6ae3b4-3f97-4e73-9c5c-c2209d652dd4)
+
 `Feature`와 `Core` 두 모듈이 물리적으로 연결되어 있기 때문에 `Feature`는 언제든 `Core`에 있는 `Network`, `LocalStorage` 등에 접근할 수 있었다. 이와 같이 계층이 명확히 분리되지 않아 개발을 하다보면 `MyPage`에서 `Network`를 직접 접근하는 등 혼란이 발생할 수 있다.
 
 Domain Layer를 도입해 두 모듈 **의존성을 물리적으로 분리**시킬 수 있었다.
