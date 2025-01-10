@@ -87,14 +87,21 @@ actor DocumentScanner: Sendable {
 
 
 
+![스크린샷, 2025-01-10 오후 4 29 56](https://github.com/user-attachments/assets/714d9c88-ecac-47c0-aff5-6b56b3ee9edc)
 
 
 
 
 
 
+![스크린샷 2025-01-10 오후 4 37 50](https://github.com/user-attachments/assets/cc07600d-5f7b-495d-b5b1-49732e29ce5f)
 
+![스크린샷, 2025-01-10 오전 2 24 55](https://github.com/user-attachments/assets/1618169d-fb7b-45d2-9632-4f6bc54633d3)
 
+![Vision Points Rectangle (X and Y-axis from 0 0 to 1 0)](https://github.com/user-attachments/assets/f22e8be6-1309-47b4-a681-068bc019bced)
+![Vision vs iOS Coordinates (X-axis 0 to 200)](https://github.com/user-attachments/assets/91704c53-fe93-4f38-bdc3-d9c36d996ee8)
+![image](https://github.com/user-attachments/assets/b9bb87b6-cc5c-411e-a434-2910fff066b2)
+![스크린샷, 2025-01-10 오후 5 36 16](https://github.com/user-attachments/assets/c47d863f-2172-4d69-8db6-46d8e13e3904)
 
 
 
