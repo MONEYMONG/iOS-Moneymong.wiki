@@ -6,7 +6,7 @@
 - [Vision 프레임워크를 사용해 Scanner 구현](#Vision-프레임워크를-사용해-Scanner-구현)
   - [VNDetectRectanglesRequest](#VNDetectRectanglesRequest)
   - [영수증 인식 및 인식한 사각형 표시](#영수증-인식-및-인식한-사각형-표시)
-  - [Vision 좌표계 -> iOS 좌표계로 변환](#Vision-좌표계-->-iOS-좌표계로-변환)
+  - [Vision 좌표계 -> iOS 좌표계로 변환](#Vision-좌표계를-iOS-좌표계로-변환)
   - [촬영한 이미지 편집](#촬영한-이미지-편집)
 - [마무리](#마무리)
 
@@ -191,7 +191,7 @@ iOS 좌표계
 
 즉, 인식한 영역을 표시하기 위해선 Vision 좌표계 -> iOS 좌표계로 변환이 필요하다.
 
-## Vision 좌표계 -> iOS 좌표계로 변환
+## Vision 좌표계를 iOS 좌표계로 변환
 
 Vision 좌표계 iOS 좌표계의 차이는 Y축이 반전되어 있다는 것이다.
 
