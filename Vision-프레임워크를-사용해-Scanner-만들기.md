@@ -38,8 +38,52 @@ Vision 프레임워크에서는 `VNDocumentCameraViewController`라는 문서 �
 
 ## VNDetectRectanglesRequest
 
+`VNDetectRectanglesRequest`는 신용카드, 명함, 문서, 간판과 같은 사각형 영역을 인지해 `VNRectangleObservation` 객체를 통해 인지한 사각형의 좌표값을 반환한다.
 
+영수증 또한 사각형이기 때문에 `VNDetectRectanglesRequest`를 통해 인식이 가능하다. `VNDetectRectanglesRequest`는 인식률을 높이기 위해 몇가지 속성값을 제공한다.
 
+|속성|설명|범위|기본 값|
+|:-:|:-:|:-:|:-:|
+|minimumAspectRatio|긴 치수를 기준으로 짧은 치수의 최소 비율|0.0 ~ 1.0|0.5|
+|maximumAspectRatio|긴 치수를 기준으로 짧은 치수의 최대 비율|0.0 ~ 1.0|0.5|
+|quadratureTolerance|모서리의 각도가 90°에서 벗어날 수 있는 최대 수치|0.0 ~ 45.0|30.0|
+|minimumSize|감지할 사각형의 최소 크기|0.0 ~ 1.0|0.2|
+|minimumConfidence|허용 가능한 최소 신뢰 수준|0.0 ~ 1.0|0.0|
+|maximumObservations|감지할 사각형의 최대 수|0 ~ (0 = 제한 없음)|1|
+
+```swift
+actor DocumentScanner: Sendable {
+
+  func scanDocument(previewSize: CGRect, pixelBuffer: CVPixelBuffer) async throws -> CGRect? {
+    return try await withCheckedThrowingContinuation { [weak self] continuation in
+      guard let self else { continuation.resume(returning: nil); return }
+      let request = VNDetectRectanglesRequest { (request: VNRequest, error: Error?) in
+        guard let results = request.results as? [VNRectangleObservation],
+              let rectangleObservation = results.first else {
+          continuation.resume(returning: nil); return
+        }
+        
+        Task {
+          await self.updateRecentScanResult(rectangleObservation)
+          let rect = rectangleObservation.boundingBox
+          continuation.resume(returning: rect)
+        }
+      }
+      
+      request.minimumAspectRatio = 0.2
+      request.maximumAspectRatio = 1.0
+      request.minimumSize = 0.3
+      request.minimumConfidence = 0.8
+      
+      let handler = VNImageRequestHandler(cvPixelBuffer: pixelBuffer, options: [:])
+      do {
+        try handler.perform([request])
+      } catch {
+        continuation.resume(throwing: error)
+      }
+    }
+  }
+```
 
 
 
