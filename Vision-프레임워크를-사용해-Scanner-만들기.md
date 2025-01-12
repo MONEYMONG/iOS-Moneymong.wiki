@@ -275,9 +275,10 @@ actor DocumentScanner: Sendable {
 ```
 
 > [!NOTE]
+> **DocumentScanner를 [Actor](https://cultured-farmhouse-488.notion.site/Actor-Thread-Safe-6fce00f0c7474efe918e5cada4d0ff97?pvs=4)로 선언한 이유**
 > `VNDetectRectanglesRequest`는 비동기로 인식 결과를 콜백 클로저를 통해 반환한다.
 > 즉, `recentScanResult`에 값을 읽고, 쓰는 과정에서 **Data Race 발생** 가능성이 있다.
-> 때문에 `DocumentScanner`의 타입을 class -> [artor](https://cultured-farmhouse-488.notion.site/Actor-Thread-Safe-6fce00f0c7474efe918e5cada4d0ff97?pvs=4)로 변경해 멀티 스레드 환경에서 **Thread Safe**하도록 하였다.
+> 때문에 `DocumentScanner`의 타입을 Class -> **Actor**로 변경해 멀티 스레드 환경에서 **Thread Safe**하도록 하였다.
 
 이후 촬영을 했을 때 촬영한 이미지를 편집하기 위해 `CIImage`를 사용해 인식한 영역만 가져와 새 이미지를 반환하도록 하였다.
 
