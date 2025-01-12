@@ -5,3 +5,6 @@
 - [영수증 스캔 시 초점이 잡히지 않는 문제](https://github.com/MONEYMONG/iOS-Moneymong/wiki/%EC%98%81%EC%88%98%EC%A6%9D-%EC%8A%A4%EC%BA%94-%EC%8B%9C-%EC%B4%88%EC%A0%90%EC%9D%B4-%EC%9E%A1%ED%9E%88%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C)
 - [Network Logging System 구축](https://github.com/MONEYMONG/iOS-Moneymong/wiki/Network-Logging-System-%EA%B5%AC%EC%B6%95)
 - [Tuist Templates Module 생성 방법](https://github.com/MONEYMONG/iOS-Moneymong/wiki/Tuist-Templates-Module-%EC%83%9D%EC%84%B1-%EB%B0%A9%EB%B2%95)
+
+**✏️ 학습 공유**
+- [Actor로 Thread Safe한 모델 만들기](https://cultured-farmhouse-488.notion.site/Actor-Thread-Safe-6fce00f0c7474efe918e5cada4d0ff97?pvs=4)
