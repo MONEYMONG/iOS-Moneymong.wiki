@@ -275,7 +275,7 @@ actor DocumentScanner: Sendable {
 ```
 
 > [!NOTE]
-> **DocumentScanner를 [Actor](https://cultured-farmhouse-488.notion.site/Actor-Thread-Safe-6fce00f0c7474efe918e5cada4d0ff97?pvs=4)로 선언한 이유**
+> **`DocumentScanner`를 [Actor](https://cultured-farmhouse-488.notion.site/Actor-Thread-Safe-6fce00f0c7474efe918e5cada4d0ff97?pvs=4)로 선언한 이유**
 >
 > `VNDetectRectanglesRequest`는 비동기로 인식 결과를 콜백 클로저를 통해 반환한다.
 > 즉, `recentScanResult`에 값을 읽고, 쓰는 과정에서 **Data Race 발생** 가능성이 있다.
