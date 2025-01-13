@@ -8,3 +8,4 @@
 
 **✏️ 학습 공유**
 - [Actor로 Thread Safe한 모델 만들기](https://cultured-farmhouse-488.notion.site/Actor-Thread-Safe-6fce00f0c7474efe918e5cada4d0ff97?pvs=4)
+- [Clean Architecture 파헤치기](https://siwon-code.tistory.com/39)
