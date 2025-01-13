@@ -7,5 +7,6 @@
 - [Tuist Templates Module 생성 방법](https://github.com/MONEYMONG/iOS-Moneymong/wiki/Tuist-Templates-Module-%EC%83%9D%EC%84%B1-%EB%B0%A9%EB%B2%95)
 
 **✏️ 학습 공유**
+- [Library와 Framework 언제 사용해야 할까?(with. iOS)](https://cultured-farmhouse-488.notion.site/Library-Framework-with-iOS-17aa44a4d9ab80a584e0dcf92980c95f?pvs=4)
 - [Actor로 Thread Safe한 모델 만들기](https://cultured-farmhouse-488.notion.site/Actor-Thread-Safe-6fce00f0c7474efe918e5cada4d0ff97?pvs=4)
 - [Clean Architecture 파헤치기](https://siwon-code.tistory.com/39)
