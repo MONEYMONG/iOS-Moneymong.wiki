@@ -39,7 +39,7 @@ public extension Coordinator {
 
 <img width=400 src="https://github.com/user-attachments/assets/1239ec05-f176-4eaf-971c-f2fffc0c8add">
 
-위와 같은 구조로 참조 관계를 수정하면, Coordinator를 참조하는 ViewController가 메모리에세 모두 해제되면 자연스럽게 Coordinator도 함께 메모리에서 해제된다.
+위와 같은 구조로 참조 관계를 수정하면, Coordinator를 참조하는 ViewController가 메모리에서 모두 해제되면 자연스럽게 Coordinator도 함께 메모리에서 해제된다.
 
 그러기 위해 Coordinator를 다음과 같이 수정하였다.
 
